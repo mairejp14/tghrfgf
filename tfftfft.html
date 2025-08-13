@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        header{
+            background-color: darkolivegreen;
+            color: rgb(0, 0, 0);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            display: flex;
+            justify-content: space-around;
+        }
+        footer{
+            background-color: rgb(125, 78, 7);
+            color: rgb(0, 0, 0);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            display: flex;
+            justify-content: space-around;
+        }
+        header:hover{
+            background-color: firebrick;
+        }
+        footer:hover{
+            background-color: darkred;
+        }
+        .nav{
+            display: flex;
+            gap: 30px;
+        }
+
+        ul{
+            list-style: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>minecraft</h1>
+        <h2>sandbox without borders</h2>
+        <button><img src="data:image/jpeg;base64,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" alt=""></button>
+    </header>
+    <footer>
+        <p>.         .                .                 .    . .  . </p>
+        <p>   ..      ..  ...                .                .  . . ..</p>
+        <p> .    ....  ..   .  ..   .   ..   ..        . </p>
+        <p>  . .   .. .  .. </p>
+        <p> . ..  ..  . ...  .</p>
+        <p>   . .. .  .. .   ... .. ... . . . .. .  </p>
+    </footer>
+    <h3>minecraft histopy</h3>
+    <p>Minecraft (произн. Майнкрафт; от англ. mine — «шахта; добывать» + craft — «ремесло; создавать») — компьютерная инди-игра в жанре песочницы, созданная шведским программистом Маркусом Перссоном и выпущенная его студией Mojang AB. В 2009 году Перссон опубликовал начальную версию игры; в конце 2011 года была выпущена стабильная версия для компьютеров Windows, Linux и macOS с распространением через официальный сайт. В последующие годы Minecraft была портирована на мобильные устройства под управлением Android, iOS и Windows Phone; на игровые приставки PlayStation 3, PlayStation 4, PlayStation Vita, Xbox 360, Xbox One, New Nintendo 3DS, Nintendo Switch и Wii U; и другие платформы. В 2014 году корпорация Microsoft приобрела права на Minecraft вместе со студией Mojang AB за 2,5 миллиарда долларов. В 2017 году была выпущена мультиплатформенная версия игры, объединившая различные версии для разных устройств.
+
+        Перссон написал Minecraft на языке программирования Java с использованием библиотеки графического вывода LWJGL, черпая идеи из таких игр, как Dwarf Fortress, Dungeon Keeper и Infiniminer[англ.]. Minecraft даёт в распоряжение игрока процедурно генерируемый и изменяемый трёхмерный мир, полностью состоящий из кубов — его можно свободно перестраивать, создавая из этих кубов сложные сооружения — эта особенность делает игру схожей с различными конструкторами, такими как Lego. Minecraft не ставит перед игроком каких-либо конкретных целей, но предлагает ему свободу действий: например, игрок может исследовать мир, добывать полезные ископаемые, сражаться с противниками и многое другое. Игра включает в себя дополнительные режимы, например, «выживание», где игроку нужно самому добывать ресурсы, и «творчество», где у игрока эти ресурсы есть в неограниченном количестве. Механика «редстоуна» (англ. Redstone) позволяет создавать в Minecraft сложные логические схемы — тем самым игра может служить виртуальным конструктором для программистов и инженеров.
+        
+        Minecraft получила всеобщее признание критиков и множество наград. Среди основных достоинств обозреватели выделили минималистичный и запоминающийся дизайн, выделяющий игру на фоне AAA-проектов; реиграбельность; простоту в освоении; и большую свободу творчества, ограниченную лишь фантазией игрока. Недостатками они посчитали сложности с созданием сетевой игры, отсутствие режима обучения и наличие недоработанных игровых элементов; однако разработчики устранили эти недостатки в последующие годы.
+        
+        Minecraft является самой продаваемой игрой в истории: по состоянию на 2023 год было продано более 300 миллионов копий на всех платформах[5], а количество игроков, запускавших игру хотя бы раз в месяц, составило 172 миллиона. В популяризации и коммерческом успехе Minecraft большую роль сыграли пользовательский контент, в том числе видеоролики, распространяемые через YouTube, и множество сторонних модификаций. По мере роста популярности игры многократно обсуждалась и возможность неигрового применения, в частности, в сферах автоматизированного проектирования и образования. В 2016 году Mojang Studios совместно с Xbox Game Studios разработала специальную версию игры Minecraft: Education Edition для образовательных учреждений.
+        
+        Minecraft оказала огромное влияние на индустрию компьютерных игр и породила множество клонов. На текущий момент она представляет собой целую франшизу, включающую в себя, помимо основной игры, такие игры как Minecraft: Story Mode, Minecraft Earth, Minecraft Dungeons и Minecraft Legends.</p>
+    <header>
+        <p></p>
+    </header>
+    <footer>
+        <a href="./minecraft.html"><img src="" alt=""></a>
+    </footer>
+</body>
+</html>
